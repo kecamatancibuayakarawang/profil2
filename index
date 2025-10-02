@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Website Resmi Kecamatan Cibuaya — Demo</title>
+  <meta name="description" content="Demo website pelayanan & informasi Kecamatan Cibuaya" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo="> 
+  <style>
+    :root{--accent:#0b6e4f;--accent-2:#066a9e;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;line-height:1.5;color:#0f172a;margin:0;background:#f8fafc}
+    header{background:white;box-shadow:0 2px 8px rgba(12,18,28,.06);position:sticky;top:0;z-index:20}
+    .container{max-width:1100px;margin:0 auto;padding:1rem}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:.6rem;align-items:center}
+    .brand h1{font-size:1.05rem;margin:0}
+    .nav-links{display:flex;gap:1rem}
+    .nav-links a{color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:1rem;padding:2.2rem 0}
+    .hero-card{background:linear-gradient(180deg,#ffffff,#f6f9fb);padding:2rem;border-radius:14px;box-shadow:0 6px 24px rgba(8,16,32,.06)}
+    .hero h2{margin:0 0 .6rem 0;font-size:1.6rem}
+    .hero p{margin:0 0 1rem;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    .card{background:white;padding:1rem;border-radius:12px;box-shadow:0 6px 18px rgba(10,12,20,.04)}
+    .card h3{margin:.3rem 0}
+    .banner{display:flex;gap:1rem;align-items:center}
+    .btn{background:var(--accent);color:white;padding:.6rem .9rem;border-radius:10px;text-decoration:none;font-weight:700}
+    .muted{color:var(--muted)}
+    footer{padding:2rem 0;margin-top:2rem}
+    /* responsive */
+    @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:640px){.grid{grid-template-columns:1fr}.hero{padding:1rem}.nav-links{display:none}}
+
+    /* floating WA */
+    .wa-float{position:fixed;right:20px;bottom:20px;background:#25D366;border-radius:999px;padding:.6rem 0;box-shadow:0 10px 30px rgba(37,211,102,.18);z-index:40}
+    .wa-float a{display:flex;align-items:center;gap:.6rem;padding:.6rem .9rem;color:white;font-weight:700;text-decoration:none}
+    .news-list{display:flex;flex-direction:column;gap:.8rem}
+    .news-item{display:flex;gap:.8rem;align-items:flex-start}
+    .news-item img{width:96px;height:64px;object-fit:cover;border-radius:8px}
+    .hero-grid{display:grid;grid-template-columns:1fr 320px;gap:1rem}
+    @media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <svg width="38" height="38" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="var(--accent)"/><path d="M7 12h10M7 8h10M7 16h6" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div>
+            <h1>Kecamatan Cibuaya</h1>
+            <div class="muted" style="font-size:.85rem">Pelayanan & Informasi Publik — Demo</div>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#berita">Berita</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#kontak">Kontak</a>
+          <a href="#tentang">Tentang</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-card">
+          <h2>Selamat datang di Website Resmi Kecamatan Cibuaya</h2>
+          <p>Informasi pelayanan publik, pengaduan masyarakat, jadwal pelayanan, dan pengumuman. Ini demo statis — tapi rasanya nyata kok.</p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+            <a class="btn" href="#layanan">Lihat Layanan</a>
+            <a class="btn" style="background:var(--accent-2)" href="#berita">Baca Berita</a>
+            <a class="btn" style="background:#ef4444" href="https://wa.me/628112345678">Laporkan Pengaduan</a>
+          </div>
+          <hr style="margin:1rem 0;border:none;height:1px;background:#eef2f6">
+          <div style="display:flex;gap:1rem;align-items:center">
+            <div style="flex:1">
+              <strong>Jam Pelayanan</strong>
+              <div class="muted">Senin - Jumat, 08.00 - 15.00 WIB</div>
+            </div>
+            <div style="flex:1">
+              <strong>Minggon</strong>
+              <div class="muted">Setiap Jumat, 09.00 — Aula Kantor</div>
+            </div>
+            <div style="flex:1">
+              <strong>Alamat</strong>
+              <div class="muted">Jl. Raya Cibuaya No.1, Kabupaten Karawang</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3>Pengumuman Terbaru</h3>
+          <div class="news-list">
+            <div class="news-item">
+              <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?q=80&w=400&auto=format&fit=crop&crop=faces&ixlib=rb-4.0.3&s=000000" alt="pengumuman">
+              <div>
+                <strong>Vaksinasi Lansia</strong>
+                <div class="muted" style="font-size:.9rem">12 Oktober 2025 — Pelayanan kesehatan keliling.</div>
+              </div>
+            </div>
+            <div class="news-item">
+              <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=400&auto=format&fit=crop&crop=faces&ixlib=rb-4.0.3&s=000000" alt="pengumuman">
+              <div>
+                <strong>Rapat Koordinasi</strong>
+                <div class="muted" style="font-size:.9rem">20 Oktober 2025 — Undangan untuk seluruh kepala RT.</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="layanan" style="margin-top:1rem">
+      <h2>Layanan Publik</h2>
+      <p class="muted">Layanan cepat dan jelas untuk kebutuhan administrasi warga Kecamatan Cibuaya.</p>
+      <div class="grid" style="margin-top:1rem">
+        <div class="card">
+          <h3>Pelayanan KTP / KK</h3>
+          <p class="muted">Syarat dan alur pengajuan KTP, KK, dan surat keterangan domisili.</p>
+        </div>
+        <div class="card">
+          <h3>Pengaduan Masyarakat</h3>
+          <p class="muted">Laporkan masalah jalan, kebersihan, atau administrasi. Ada form dan nomor pelapor.</p>
+        </div>
+        <div class="card">
+          <h3>Perizinan</h3>
+          <p class="muted">Informasi perizinan usaha mikro dan rekomendasi administrasi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="berita" style="margin-top:1.6rem">
+      <h2>Berita & Pengumuman</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=000000" alt="berita" style="width:100%;height:150px;object-fit:cover;border-radius:8px">
+          <h3 style="margin-top:.6rem">Pembangunan Taman Kota</h3>
+          <p class="muted">Progres pembangunan taman kota di RW 03 mencapai 60%.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=000000" alt="berita" style="width:100%;height:150px;object-fit:cover;border-radius:8px">
+          <h3 style="margin-top:.6rem">Baksos Lingkungan</h3>
+          <p class="muted">Aksi bersih-bersih serentak oleh warga, partisipasi tinggi dari pemuda.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1542744094-24638eff58bb?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=000000" alt="berita" style="width:100%;height:150px;object-fit:cover;border-radius:8px">
+          <h3 style="margin-top:.6rem">Pelatihan UMKM</h3>
+          <p class="muted">Pelatihan digital marketing untuk pelaku UMKM kecamatan.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tentang" style="margin-top:1.6rem">
+      <h2>Tentang Kecamatan Cibuaya</h2>
+      <p class="muted">Kecamatan Cibuaya adalah wilayah administratif di Kabupaten Karawang yang bertugas menyelenggarakan pelayanan publik dasar dan koordinasi pemerintahan tingkat kecamatan.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem">
+        <div class="card">
+          <h3>Visi</h3>
+          <p>Mewujudkan pelayanan publik yang cepat, transparan, dan partisipatif.</p>
+        </div>
+        <div class="card">
+          <h3>Misi</h3>
+          <ul>
+            <li>Meningkatkan kualitas layanan administrasi kependudukan.</li>
+            <li>Mendorong partisipasi warga dalam pembangunan.</li>
+            <li>Mengoptimalkan pelayanan berbasis digital.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" style="margin-top:1.6rem">
+      <h2>Kontak</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem">
+        <div class="card">
+          <h3>Kantor Kecamatan</h3>
+          <p class="muted">Jl. Raya Cibuaya No.1, Karawang<br>Telp: (0267) 123456<br>Email: kec.cibuaya@pemkabkarawang.go.id</p>
+        </div>
+        <div class="card">
+          <h3>Form Kontak</h3>
+          <p class="muted">(Demo) Isi nama, email, dan pesan — pada implementasi nyata akan terkirim ke email dinas.</p>
+          <form onsubmit="event.preventDefault();alert('Ini demo: form belum terkoneksi.');" style="display:flex;flex-direction:column;gap:.6rem">
+            <input placeholder="Nama" style="padding:.6rem;border-radius:8px;border:1px solid #e6edf3">
+            <input placeholder="Email" style="padding:.6rem;border-radius:8px;border:1px solid #e6edf3">
+            <textarea placeholder="Pesan" rows="3" style="padding:.6rem;border-radius:8px;border:1px solid #e6edf3"></textarea>
+            <button class="btn" type="submit">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="background:white;border-top:1px solid #eef2f6;margin-top:2rem">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <strong>Kecamatan Cibuaya</strong>
+        <div class="muted">© 2025 — Demo website</div>
+      </div>
+      <div class="muted">Dibuat untuk demo oleh ChatGPT — siap dikustomisasi</div>
+    </div>
+  </footer>
+
+  <div class="wa-float">
+    <a href="https://wa.me/628112345678" target="_blank">📞 Hubungi via WhatsApp</a>
+  </div>
+
+</body>
+</html>
